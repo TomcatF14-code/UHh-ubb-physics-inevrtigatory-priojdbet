@@ -1,0 +1,49 @@
+1. Noether’s Theorem in Field Theory
+
+Noether's Theorem establishes a profound link between symmetries and conservation laws in physics. 
+It asserts that every continuous symmetry of the action in a physical system corresponds to a conserved quantity, 
+such as energy, momentum, or angular momentum. In field theory, this theorem underpins much of modern physics, providing
+essential insights into the behavior of quantum fields and fundamental forces. Its applications range from classical mechanics to 
+quantum field theory and general relativity, where symmetries determine the conservation of various physical quantities across space and time.
+
+2. Schrödinger Equation
+
+The Schrödinger equation is the fundamental equation governing quantum mechanics, describing how the quantum state 
+of a system evolves over time. It is used to determine the wavefunction, which provides the probability distribution of 
+a particle’s position and other physical properties. The time-dependent form of the equation captures the dynamic evolution 
+of quantum systems, while the time-independent form is useful for stationary states, such as in atomic and molecular systems. 
+This equation is crucial for understanding microscopic phenomena and is foundational in fields such as quantum chemistry, particle physics, 
+and condensed matter physics.
+
+3. Riemannian Geometry & Curved Spacetime
+
+Riemannian geometry is the study of curved spaces and the mathematical framework that describes the curvature of 
+spacetime in general relativity. By using the metric tensor and the Riemann curvature tensor, Riemannian geometry provides
+a way to understand the effects of mass and energy on spacetime, such as gravitational time dilation and the bending of light 
+near massive objects. This geometry is central to the theory of general relativity, where it explains phenomena like black holes, 
+gravitational waves, and the expansion of the universe, offering a deeper understanding of the fabric of spacetime itself.
+
+4. Schwarzschild Solution (Black Hole Spacetime)
+
+The Schwarzschild solution is a solution to Einstein’s field equations describing the spacetime surrounding a 
+spherical, non-rotating mass, such as a static black hole. Key features include the event horizon, beyond which 
+nothing can escape, and a central singularity where gravitational forces become infinite. The Schwarzschild metric 
+provides a model for understanding black hole properties, gravitational time dilation, and light behavior near these
+extreme gravitational sources. It is fundamental for both theoretical astrophysics and observational astronomy, offering 
+insights into the nature of black holes and spacetime under extreme conditions.
+
+5. Green’s Function in Quantum Scattering
+
+In quantum scattering theory, Green’s functions are essential mathematical tools used to describe how particles 
+propagate through spacetime and interact with other fields or particles. They facilitate the solution of differential 
+equations governing quantum systems and are pivotal in calculating scattering amplitudes, which predict the outcome of pa
+rticle collisions. Green’s functions are used in perturbation theory to derive physical quantities such as cross-sections 
+and decay rates and are central to quantum field theories like Quantum Electrodynamics (QED), providing an effective method for analyzing quantum interactions.
+
+6. Gravitational Redshift Near Event Horizon
+
+Gravitational redshift is a phenomenon where light emitted from a strong gravitational field shifts toward longer wavelengths
+as it escapes. Near the event horizon of a black hole, this effect becomes extreme, with light becoming infinitely redshifted
+and unobservable from a distance. This effect is a direct consequence of spacetime curvature, as described by general relativity. 
+Gravitational redshift serves as a key observational signature for black holes, allowing astronomers to test the predictions of 
+general relativity and better understand the nature of black holes and other dense cosmic objects.
